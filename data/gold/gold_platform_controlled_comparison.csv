@@ -1,0 +1,12 @@
+Perbandingan,Jendela waktu,Platform,Bahasa,n,% negatif,% netral,% positif,Rata-rata skor,Metode label
+YouTube Indonesia vs X Pendidikan Tinggi,19 May 2023 – 27 Feb 2026,YouTube Indonesia,id,1695,63.12684365781711,11.91740412979351,24.95575221238938,-0.35833509754173004,Transformer (RoBERTa/IndoBERT)
+YouTube Indonesia vs X Pendidikan Tinggi,19 May 2023 – 27 Feb 2026,X Pendidikan Tinggi,id,1009,66.6005946481665,20.614469772051535,12.784935579781962,-0.5122148987805811,Transformer (RoBERTa/IndoBERT)
+YouTube Indonesia vs X Pendidikan Tinggi,19 May 2023 – 27 Feb 2026,X Pendidikan Tinggi (label acuan),id,1009,42.41823587710605,24.08325074331021,33.49851337958374,,Label acuan manual
+X Pendidikan Tinggi vs X #ChatGPT (Kaggle),03 Apr 2023 – 13 May 2023,X Pendidikan Tinggi,id,12,41.66666666666667,41.66666666666667,16.666666666666664,-0.304038048935278,Transformer (RoBERTa/IndoBERT)
+X Pendidikan Tinggi vs X #ChatGPT (Kaggle),03 Apr 2023 – 13 May 2023,X #ChatGPT (Kaggle),id,161,28.57142857142857,58.38509316770186,13.043478260869565,-0.1353669946339713,Transformer (RoBERTa/IndoBERT)
+X Pendidikan Tinggi vs X #ChatGPT (Kaggle),03 Apr 2023 – 13 May 2023,X Pendidikan Tinggi (label acuan),id,12,8.333333333333332,33.33333333333333,58.333333333333336,,Label acuan manual
+Kontrol bahasa: X #ChatGPT (Kaggle) id vs en,03 Apr 2023 – 13 May 2023,X #ChatGPT (Kaggle),id,161,28.57142857142857,58.38509316770186,13.043478260869565,-0.1353669946339713,Transformer (RoBERTa/IndoBERT)
+Kontrol bahasa: X #ChatGPT (Kaggle) id vs en,03 Apr 2023 – 13 May 2023,X #ChatGPT (Kaggle),en,722,17.86703601108033,24.653739612188367,57.479224376731295,0.23303919667590028,VADER
+Rujukan: seluruh periode (lang = id),19 May 2023 – 01 Nov 2026,YouTube Indonesia,id,2439,66.13366133661337,11.603116031160312,22.263222632226324,-0.4082155782554478,Transformer (RoBERTa/IndoBERT)
+Rujukan: seluruh periode (lang = id),09 Dec 2022 – 27 Feb 2026,X Pendidikan Tinggi,id,1059,66.19452313503305,20.302171860245515,13.503305004721437,-0.5038806574877381,Transformer (RoBERTa/IndoBERT)
+Rujukan: seluruh periode (lang = id),03 Apr 2023 – 13 May 2023,X #ChatGPT (Kaggle),id,161,28.57142857142857,58.38509316770186,13.043478260869565,-0.1353669946339713,Transformer (RoBERTa/IndoBERT)

@@ -1,0 +1,34 @@
+# Tema Streamlit dipetakan dari token Stisla 3 (https://stisla.dev/docs/specification).
+# Nilai OKLCH Stisla dikonversi ke hex sRGB karena Streamlit/Plotly membutuhkan hex.
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+baseFontSize = 14
+headingFontWeights = [300, 500, 500, 500, 500, 500]
+primaryColor = "#2274e2"              # --color-primary  oklch(57.3% .1844 257.69)
+backgroundColor = "#ffffff"           # --color-background / --color-surface
+secondaryBackgroundColor = "#f8f8f8"  # --color-surface-2
+textColor = "#262626"                 # --color-foreground  oklch(27% 0 0)
+borderColor = "#eeeeee"               # --color-border      oklch(95% 0 0)
+linkColor = "#0a64d0"                 # --color-primary-emphasis
+showWidgetBorder = true
+showSidebarBorder = false
+baseRadius = "0.75rem"                # --radius-md
+buttonRadius = "0.75rem"
+redColor = "#e52629"                  # --color-danger
+greenColor = "#008826"                # --color-success
+orangeColor = "#f59f0a"               # --color-warning
+blueColor = "#2274e2"                 # --color-primary
+dataframeHeaderBackgroundColor = "#f8f8f8"
+dataframeHeaderTextColor = "#696969"  # --color-muted-foreground
+dataframeBorderColor = "#eeeeee"
+chartCategoricalColors = ["#2274e2", "#f59f0a", "#008826"]
+
+[theme.sidebar]
+backgroundColor = "#e2e7ef"           # shell Meridian  oklch(0.9272 0.0116 257.69)
+secondaryBackgroundColor = "#ffffff"

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="32" viewBox="0 0 220 32">
+  <rect x="0" y="4" width="24" height="24" rx="6" fill="#262626"/>
+  <path d="M7 20.5 L11 15.5 L14 18 L18 11.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="21" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="600" fill="#262626">Telematika · Topik 3</text>
+</svg>

@@ -1,0 +1,15 @@
+# Rahasia (API key YouTube & PII_HASH_SALT)
+.env
+.streamlit/secrets.toml
+# Data mentah berisi identitas akun asli — jangan diunggah ke GitHub/Streamlit Cloud
+data/bronze/
+# Cadangan lokal
+_backup/
+__pycache__/
+.ipynb_checkpoints/
+# Layer silver: sisa pola @handle baru dibersihkan di layer Gold
+data/silver/
+# Materi kuliah (PDF dosen)
+Materi/
+# Konfigurasi lokal Claude Code
+.claude/

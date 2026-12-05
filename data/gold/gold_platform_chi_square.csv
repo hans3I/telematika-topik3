@@ -1,0 +1,4 @@
+Perbandingan,Jendela waktu,chi2,p-value,Cramér's V,Catatan
+YouTube Indonesia vs X Pendidikan Tinggi,19 May 2023 – 27 Feb 2026,78.63094806133782,8.423771446436741e-18,0.17052710232169666,
+X Pendidikan Tinggi vs X #ChatGPT (Kaggle),03 Apr 2023 – 13 May 2023,1.3053572424750013,0.520649285027631,0.08686436315636407,n < 30 pada salah satu platform → tafsirkan hati-hati
+YouTube Indonesia vs X #ChatGPT (Kaggle),-,,,,tidak ada irisan periode
